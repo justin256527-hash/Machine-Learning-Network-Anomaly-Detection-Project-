@@ -106,6 +106,30 @@ The model assigns an anomaly score to every observation and flags the most unusu
 
 Three graphs are automatically generated:
 
+## Results
+
+### Open vs. Closed Ports
+
+![](open_closed_distribution.png)
+
+**Figure 1.** Distribution of open and closed ports identified during dataset generation. Most ports are closed, reflecting a typical network where only a limited number of services are exposed.
+
+---
+
+### Port Number vs. Response Time
+
+![](port_vs_rtt.png)
+
+**Figure 2.** Scatter plot showing TCP response time (RTT) for each scanned port. Most observations fall below 250 ms, while higher response times indicate potential anomalies.
+
+---
+
+### Isolation Forest Anomaly Detection
+
+![](anomalies.png)
+
+**Figure 3.** Results of the Isolation Forest model. Blue points represent normal network behavior, while orange points indicate observations classified as anomalous based on response time and port characteristics.
+
 ### Open vs Closed Ports
 
 Displays the distribution of detected open and closed ports.
@@ -205,6 +229,8 @@ Always obtain permission before scanning networks you do not own.
 - Interactive dashboard using Streamlit
 - Compare Isolation Forest with Local Outlier Factor and One-Class SVM
 - Add configurable scanning profiles
+
+
 
 ---
 
